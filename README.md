@@ -1,4 +1,4 @@
-# cicd-build-test-push-pipeline
+# CICD-Pipelines-Continuous-Delivery
 
 A complete pull-request-to-registry delivery pipeline for a small Python service: lint, unit tests with a coverage gate, an optional SonarQube analysis, an immutable versioned image pushed to GitHub Container Registry, and branch protection managed as code so `main` can only change through a reviewed, green PR.
 
