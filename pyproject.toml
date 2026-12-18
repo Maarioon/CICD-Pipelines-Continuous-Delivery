@@ -1,0 +1,15 @@
+[project]
+name = "inventory-api"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=inventory_api --cov-report=term-missing --cov-report=xml --cov-fail-under=85"
+
+[tool.ruff]
+line-length = 110
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
