@@ -1,5 +1,7 @@
 # CICD-Pipelines-Continuous-Delivery
 
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+
 A complete pull-request-to-registry delivery pipeline for a small Python service: lint, unit tests with a coverage gate, an optional SonarQube analysis, an immutable versioned image pushed to GitHub Container Registry, and branch protection managed as code so `main` can only change through a reviewed, green PR.
 
 ![Architecture](docs/architecture.svg)
